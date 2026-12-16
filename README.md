@@ -44,3 +44,10 @@ This is a local, single-resource allocation model using non-negative safe intege
 ## License
 
 MIT.
+
+## Tactord token
+
+Ticker: **$TACTORD**  
+Token contract address (project-supplied): `0x1d0c2ed0b02d2e6660b3ca6dd5f983e98d2681f4`
+
+For project information, see the [official profile](https://github.com/tactordagents). The token address is not a deployment address for the CRE engine or reference contracts and is not required to run this repository.
