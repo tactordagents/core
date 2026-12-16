@@ -1,5 +1,11 @@
 # Tactord Core
 
+<p><img src="https://raw.githubusercontent.com/tactordagents/Tactord/main/public/tactord.svg" width="42" alt="Tactord mark"></p>
+
+[![CI](https://github.com/tactordagents/core/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/tactordagents/core/actions/workflows/test.yml)
+
+[Website](https://tactord.com) · [Ecosystem](https://github.com/tactordagents) · [Changelog](CHANGELOG.md)
+
 Deterministic allocation primitives for Coordinated Resource Execution (CRE).
 
 [Website](https://tactord.com) · [Project](https://github.com/tactordagents/Tactord) · [X](https://x.com/TactordAgents)
