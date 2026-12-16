@@ -39,7 +39,7 @@ The package exposes JavaScript ESM and TypeScript declarations. It is not publis
 
 ## Scope
 
-This is a local, single-resource allocation model using non-negative safe integer units. The engine does not hold funds, authenticate agents, persist reservations, resolve arbitrary dependencies, or submit transactions. Its conflict model concerns capacity only. Robinhood Chain settlement, concurrent resource reservations and policy enforcement are future work. The existing website has a separate local workspace; integration with this package is pending.
+This is a local, single-resource allocation model using non-negative safe integer units. The engine does not hold funds, authenticate agents, persist reservations, resolve arbitrary dependencies, or submit transactions. Its conflict model concerns capacity only. Robinhood Chain settlement, concurrent resource reservations and policy enforcement are future work. The [website workspace](https://github.com/tactordagents/Tactord) and [MCP server](https://github.com/tactordagents/mcp) use this core through the pinned [SDK](https://github.com/tactordagents/sdk).
 
 ## License
 
