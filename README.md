@@ -47,6 +47,7 @@ MIT.
 
 ## Tactord token
 
-Ticker: **$TAC**
+Ticker: **$TAC**  
+Token contract address (project-supplied): `0x781c51bbd1fa0363bf8502b9a9ca2f1c68603555`
 
 For project information, see the [official profile](https://github.com/tactordagents).
